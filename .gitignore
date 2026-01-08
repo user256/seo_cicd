@@ -1,0 +1,15 @@
+# Block all CSV and XML files
+*.csv
+*.xml
+
+# Ignore Python virtual environments
+venv/
+.env
+
+# Ignore all generated files
+__pycache__/
+*.pyc
+
+# Ignore dynamic working files
+reports/
+files/

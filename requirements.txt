@@ -1,0 +1,7 @@
+aiohttp==3.12.8
+beautifulsoup4==4.13.4
+hypercorn==0.17.3
+lxml==5.4.0
+quart==0.20.0
+Requests==2.32.4
+selenium==4.33.0
